@@ -1,0 +1,49 @@
+{
+  "generated_at": 1790261646.5706992,
+  "episodes": [
+    {
+      "episode_id": 1,
+      "mode": "astar",
+      "score": 10,
+      "max_length": 6,
+      "foods_collected": 3,
+      "survived": true,
+      "duration_frames": 125,
+      "generation": null,
+      "timestamp": 1790261646.5700707
+    }
+  ],
+  "moves": [
+    {
+      "move_id": 1,
+      "mode": "astar",
+      "step": 1,
+      "decision_time_ms": 1.2,
+      "explored_cells": 20,
+      "path_length": 5,
+      "fallback_used": false,
+      "timestamp": 1790261646.5700803
+    }
+  ],
+  "summary": {
+    "episode_count": 1,
+    "move_count": 1,
+    "by_mode": {
+      "astar": {
+        "episodes": 1,
+        "moves": 1,
+        "mean_score": 10.0,
+        "mean_duration_frames": 125.0,
+        "mean_decision_time_ms": 1.2,
+        "survival_rate": 1.0,
+        "mean_path_length": 5.0,
+        "fallback_rate": 0.0
+      }
+    },
+    "overall": {
+      "mean_score": 10.0,
+      "mean_duration_frames": 125.0,
+      "mean_decision_time_ms": 1.2
+    }
+  }
+}
